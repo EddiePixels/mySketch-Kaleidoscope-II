@@ -1,0 +1,11 @@
+# openFrameworks build files
+bin/
+obj/
+*.o
+*.log
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
