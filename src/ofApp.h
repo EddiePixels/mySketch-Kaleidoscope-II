@@ -35,6 +35,6 @@ public:
 	ofColor c;
 	int mx, my, pmx, pmy;
 	float d, lw;
-	bool circleMode = false;
+	bool circleMode = true;
 	bool huNoise = false;
 };
